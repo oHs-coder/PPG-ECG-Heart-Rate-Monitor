@@ -99,7 +99,7 @@ Los registros de señales no se publican porque pueden contener datos de persona
 
 ## Autores
 
-Hosman Javier Nieto Cruz · Joel Eduardo Reyes Barrios · Estefanía Polo Molano. Universidad Distrital Francisco José de Caldas, Bogotá.
+[Hosman Javier Nieto Cruz](https://github.com/oHs-coder) · [Joel Eduardo Reyes Barrios](https://github.com/joel05reyes) · [Estefanía Polo Molano](https://github.com/Esteffannia). Universidad Distrital Francisco José de Caldas, Bogotá.
 
 ## Licencia y atribución
 
